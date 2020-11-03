@@ -1,6 +1,6 @@
 #  Welcome to the project: Calculator-Using ARM Micro-controller 
 
-## Branch : Electronics and Communication Engineering
+## Branch: Electronics and Communication Engineering
 
 
 ### The Team Members and their details are:
