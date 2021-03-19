@@ -1,4 +1,4 @@
-#  Welcome to the project: Calculator-Using ARM Micro-controller 
+ Calculator-Using ARM Micro-controller 
 
 ## Branch: Electronics and Communication Engineering
 
